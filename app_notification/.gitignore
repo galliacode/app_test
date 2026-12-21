@@ -1,0 +1,11 @@
+# Build output. Anchored with a leading slash so that the folder
+# offline-repo/com/android/tools/build/ (the Android build plugin) is NOT ignored.
+/.gradle/
+/build/
+/app/build/
+/local.properties
+# signing key and its passwords: keep private, keep a backup
+keystore.properties
+*.keystore
+# joined by build-release.bat from the two .part files
+/gradle/wrapper/gradle-9.1.0-bin.zip
